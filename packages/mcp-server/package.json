@@ -1,17 +1,17 @@
 {
-	"name": "jlceda-eda-mcp",
+	"name": "@iflow-mcp/xuf163-jlc-eda-mcp",
 	"version": "0.0.17",
 	"description": "MCP server that drives JLCEDA Pro local client via an extension bridge",
 	"type": "module",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/XuF163/jlc-eda-mcp"
+		"url": "https://github.com/iflow-mcp/xuf163-jlc-eda-mcp"
 	},
 	"files": [
 		"dist"
 	],
 	"bin": {
-		"jlceda-eda-mcp": "dist/cli.js"
+		"iflow-mcp-xuf163-jlc-eda-mcp": "dist/cli.js"
 	},
 	"scripts": {
 		"build": "tsc -p tsconfig.json",
